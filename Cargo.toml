@@ -1,0 +1,8 @@
+[package]
+name = "ara1727"
+version = "1.0.0"
+edition = "2021"
+description = "Volleyball Rotation Lab — local trilingual agent"
+license = "MIT"
+
+[dependencies]
